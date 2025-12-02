@@ -1,3 +1,11 @@
-currently working on desktop, web, and mobile projects
-I’m learning web technologies (Vue, HTML, CSS, JavaScript, and TypeScript)
-I’m 
+# Clone the repository
+git clone https://github.com/cyseroae8-lab/cyser0.git
+
+# Go into the folder
+cd project-name
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
